@@ -363,6 +363,39 @@ For healthcare organizations that need expert guidance on HIPAA compliance, [Pet
 
 ---
 
+
+---
+
+## ⚠️ Why Self-Conducted HIPAA Risk Assessments Fall Short
+
+The OCR has been clear: **a risk assessment is the #1 item they review during a breach investigation.** If yours is incomplete, it becomes evidence *against* you. Common pitfalls:
+
+- **Using a checklist as the assessment** — A checklist identifies requirements; a risk assessment quantifies threats, vulnerabilities, and likelihood for *your specific environment*
+- **Missing ePHI inventory** — If you can't document every system, device, and workflow that touches ePHI, your assessment has blind spots
+- **No risk ratings** — Listing safeguards without scoring likelihood × impact means you can't prioritize remediation
+- **Static documents** — OCR expects risk assessments to be updated whenever systems change, not just annually
+- **Business Associate gaps** — Your BA agreements and their security posture must be part of your assessment
+
+> **In 2024-2025, the average HIPAA breach settlement was $1.2M. In every case, OCR cited inadequate risk analysis as a contributing factor.**
+
+---
+
+## 📞 Need a Professional HIPAA Risk Assessment?
+
+**This template gives you the framework. We give you a defensible assessment that stands up to OCR scrutiny.**
+
+[Petronella Technology Group](https://petronellatech.com/compliance/hipaa-compliance/) has conducted HIPAA security risk assessments for healthcare providers, dental practices, behavioral health clinics, and business associates since 2002.
+
+| Service | What You Get |
+|---------|-------------|
+| **Free HIPAA Readiness Call** | 30-minute assessment of your current compliance posture |
+| **Full SRA Engagement** | On-site or remote assessment, ePHI flow mapping, risk scoring, remediation roadmap |
+| **Managed HIPAA Compliance** | Ongoing monitoring, policy updates, workforce training, breach response |
+| **Technical Safeguard Implementation** | Encryption, access controls, audit logging, backup/DR |
+
+**→ [Schedule a Free HIPAA Consultation](https://petronellatech.com/contact-us/schedule-appointment/)** | Call [(919) 422-8500](tel:+19194228500)
+
+
 ## About
 
 This HIPAA security risk assessment template is maintained by **[Petronella Technology Group](https://petronellatech.com)**, a cybersecurity and IT compliance firm headquartered in Raleigh, North Carolina. Founded in 2002, Petronella Technology Group has over 23 years of experience helping healthcare organizations protect patient data and achieve HIPAA compliance.
